@@ -10,6 +10,8 @@
   AI Agents · Financial Intelligence · Document Understanding · Policy Engines · Human-in-the-Loop · Auditability
 </p>
 
+
+!{}(https://github.com/lucylow/ai-agents-Policy-Aware-Finance-Receipt-Auditor/blob/main/Policy-Aware%20AI%20Receipt%20Auditor.png?raw=true)
 ---
 
 ## 1. Overview
